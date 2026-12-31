@@ -678,7 +678,13 @@
     @media (max-width:900px) { .hero-image-frame, .hero-image-frame:hover { width:min(320px,80vw); height:auto; aspect-ratio:1; } }
     @media (max-width:600px) { .nav-links { flex:1; margin-right:.6rem; gap:.3rem; } .nav-links a { font-size:.58rem; } .lang button { padding:.3rem .45rem; } a.project-card { border-radius:24px; top:76px; } }
     .back-top { width:52px; height:52px; border-radius:50%; padding:0; display:flex; align-items:center; justify-content:center; flex-shrink:0; font-size:1.4rem; letter-spacing:0; }
-  </style>
+  
+    /* Perbaikan: label kategori selalu terlihat (tidak terpotong) dan lebih kontras */
+    a.project-card .project-body { justify-content:safe center; padding-block:clamp(1.25rem,4vh,3rem); }
+    a.project-card .kind { flex-shrink:0; background:var(--accent); border-color:var(--accent); color:#070b12; margin-bottom:clamp(.6rem,2vh,1.2rem); }
+    a.project-card .project-title { font-size:clamp(1.8rem,min(5.5vw,8vh),4.5rem); max-width:18ch; margin-bottom:clamp(.6rem,2vh,1.2rem); }
+    a.project-card .project-desc { font-size:clamp(.95rem,min(1.6vw,2.6vh),1.35rem); margin-bottom:clamp(.6rem,2vh,1.2rem); }
+</style>
 </head>
 <body>
 <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
